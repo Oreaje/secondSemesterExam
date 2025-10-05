@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import ErrorBoundary from "./component/ErrorBoundary";
 import Editor from './component/editor'
 import Preview from './component/preview'
 
