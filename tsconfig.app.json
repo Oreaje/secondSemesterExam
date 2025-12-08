@@ -7,6 +7,10 @@
     "module": "ESNext",
     "types": ["vite/client"],
     "skipLibCheck": true,
+<<<<<<< HEAD
+=======
+    "allowJs": true,
+>>>>>>> ed2927a533cf43eaeba3f00b3b2ad350d32b0d4b
 
     /* Bundler mode */
     "moduleResolution": "bundler",
